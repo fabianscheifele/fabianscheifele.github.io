@@ -433,6 +433,103 @@ section:nth-child(even) {
   text-align: justify;
 }
 
+/* ── PROJECTS ── */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+}
+
+.project-card {
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--accent);
+  transition: box-shadow .2s, transform .2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,.13);
+  transform: translateY(-2px);
+}
+
+.project-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(49,130,206,.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: .4rem;
+  line-height: 1.4;
+}
+
+.project-card .project-type {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: .75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: .8rem;
+}
+
+.project-card p {
+  font-size: .92rem;
+  flex-grow: 1;
+  margin-bottom: 1.25rem;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-bottom: 1.25rem;
+}
+
+.project-tag {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: .72rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(49,130,206,.08);
+  border: 1px solid rgba(49,130,206,.22);
+  border-radius: 999px;
+  padding: .15rem .65rem;
+}
+
+.project-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--accent);
+  border-radius: 6px;
+  padding: .45rem 1rem;
+  text-decoration: none;
+  align-self: flex-start;
+  transition: background .2s, transform .15s;
+}
+
+.project-launch:hover {
+  background: var(--blue);
+  transform: translateY(-1px);
+}
+
 /* ── Footer ── */
 footer {
   background: var(--navy);
@@ -591,5 +688,10 @@ footer a { color: rgba(255,255,255,.75); }
   #back-to-top {
     bottom: 1.25rem;
     right: 1.25rem;
+  }
+
+  /* Project grid */
+  .project-grid {
+    grid-template-columns: 1fr;
   }
 }
